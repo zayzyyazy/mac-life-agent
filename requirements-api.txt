@@ -1,0 +1,2 @@
+# FastAPI deps are listed in requirements.txt (kept for pip -r requirements-api.txt)
+-r requirements.txt
