@@ -96,3 +96,7 @@ Approvals still run through `approve_once` — nothing executes without approval
 ```bash
 streamlit run app.py
 ```
+
+## Author
+
+**zayzyyazy** — https://github.com/zayzyyazy
